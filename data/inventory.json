@@ -11,75 +11,75 @@
   },
   "Produce": {
     "garlic": {
-      "quantity": 5,
-      "threshold": 3
+      "quantity": 0,
+      "threshold": 2
     },
     "onions": {
-      "quantity": 4,
-      "threshold": 2
-    },
-    "tomatoes": {
-      "quantity": 3,
-      "threshold": 2
+      "quantity": 0,
+      "threshold": 1
     },
     "spinach": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     },
     "peas": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     },
     "potatos": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     }
   },
   "Pantry": {
     "olive_oil": {
-      "quantity": 1,
-      "threshold": 1
+      "quantity": 0,
+      "threshold": 2
     },
     "pasta": {
-      "quantity": 3,
+      "quantity": 0,
       "threshold": 2
     },
     "rice": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     },
-   "beans": {
-      "quantity": 1,
+    "beans": {
+      "quantity": 0,
       "threshold": 1
     },
-   "lentils": {
-      "quantity": 1,
+    "lentils": {
+      "quantity": 0,
       "threshold": 1
     },
-    "canned_tomatoes": {
-      "quantity": 2,
+    "canned_tomatoes_crushed": {
+      "quantity": 0,
+      "threshold": 2
+    },
+    "canned_tomatoes_diced": {
+      "quantity": 0,
       "threshold": 2
     },
     "dried_oregano": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     },
     "bay_leaf": {
-      "quantity": 1,
+      "quantity": 0,
       "threshold": 1
     }
   },
   "Fridge": {
     "eggs": {
-      "quantity": 6,
+      "quantity": 0,
       "threshold": 6
     },
-    "olives": {
-      "quantity": 1,
-      "threshold": 1
-    },
     "protien": {
-      "quantity": 1,
+      "quantity": 0,
+      "threshold": 2
+    },
+    "ice_cream": {
+      "quantity": 0,
       "threshold": 2
     }
   }
